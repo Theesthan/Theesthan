@@ -1,22 +1,22 @@
 {
-  "xp": 1150,
+  "xp": 1152,
   "level": 10,
-  "into": 150,
+  "into": 152,
   "span": 210,
   "streak": 44,
   "repos": 30,
   "langs": [
     [
       "Python",
-      61.8
+      61.3
     ],
     [
       "TypeScript",
-      29.6
+      30.6
     ],
     [
       "C++",
-      3.7
+      3.6
     ],
     [
       "Java",
